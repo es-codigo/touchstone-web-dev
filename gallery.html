@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Book Haven</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="https://cdn2.sophia.org/markup_pictures/38797/file/c08fd4e43a71064a2c5800add4307345.png" alt="Book Haven Logo" class="logo-img">
+                Book Haven
+            </a>
+            <button class="hamburger" id="hamburger-menu" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="cart-icon">
+                <a href="#" id="view-cart-link">🛒 <span id="cart-count">0</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="gallery-section">
+            <h1>Our Collection</h1>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://cdn2.sophia.org/markup_pictures/42784/file/cbbabbf6c98fb9ac8d5d0e00e904b023.png" alt="Brie Mine 4Ever, a book for cheese lovers">
+                    <h3>Brie Mine 4Ever, a book for cheese lovers</h3>
+                    <p>$15.99</p>
+                    <button class="add-to-cart-btn" data-name="Brie Mine 4Ever, a book for cheese lovers" data-price="15.99">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://cdn2.sophia.org/markup_pictures/42785/file/09d7c4abfd897fef28d79af05ca02e2e.png" alt="Glory Riders, a book about bikers">
+                    <h3>Glory Riders, a book about bikers</h3>
+                    <p>$18.99</p>
+                    <button class="add-to-cart-btn" data-name="Glory Riders, a book about bikers" data-price="18.99">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://cdn2.sophia.org/markup_pictures/42786/file/ba3a50be61dab549f87ba951a49ed110.png" alt="Sorcerer’s Shadowed Chronicles, a fantasy book">
+                    <h3>Sorcerer’s Shadowed Chronicles, a fantasy book</h3>
+                    <p>$14.50</p>
+                    <button class="add-to-cart-btn" data-name="Sorcerer’s Shadowed Chronicles, a fantasy book" data-price="14.50">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://cdn2.sophia.org/markup_pictures/42787/file/d2c65b7ff3661c4d3a945a80e13f657c.png" alt="Ball, a magazine about pickleball">
+                    <h3>Ball, a magazine about pickleball</h3>
+                    <p>$17.00</p>
+                    <button class="add-to-cart-btn" data-name="Ball, a magazine about pickleball" data-price="17.00">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://cdn2.sophia.org/markup_pictures/42788/file/8d40613d5c21f0b17311413ccdc977b5.png" alt="Travel, a magazine for travelers">
+                    <h3>Travel, a magazine for travelers</h3>
+                    <p>$16.50</p>
+                    <button class="add-to-cart-btn" data-name="Travel, a magazine for travelers" data-price="16.50">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://cdn2.sophia.org/markup_pictures/42789/file/40fa6225a49bf6e022dee7f81e12e83a.png" alt="Eat., a magazine for foodies">
+                    <h3>Eat., a magazine for foodies</h3>
+                    <p>$12.99</p>
+                    <button class="add-to-cart-btn" data-name="Eat., a magazine for foodies" data-price="12.99">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://cdn2.sophia.org/markup_pictures/42790/file/8429efc117f9e43a5f4ec887cb808a34.png" alt="A canvas tote bag with black lettering that says ALL I DO IS READ READ READ">
+                    <h3>A canvas tote bag with black lettering that says ALL I DO IS READ READ READ</h3>
+                    <p>$14.00</p>
+                    <button class="add-to-cart-btn" data-name="A canvas tote bag with black lettering that says ALL I DO IS READ READ READ" data-price="14.00">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://cdn2.sophia.org/markup_pictures/42791/file/4f5d6556ca4b5aadc11cce74adadb9d0.png" alt="A notebook with text on the cover that says Book Haven Bookstore">
+                    <h3>A notebook with text on the cover that says Book Haven Bookstore</h3>
+                    <p>$17.50</p>
+                    <button class="add-to-cart-btn" data-name="A notebook with text on the cover that says Book Haven Bookstore" data-price="17.50">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://cdn2.sophia.org/markup_pictures/42792/file/b6514b40691664e175da8f51576c4f85.png" alt="A set of four Book Haven Bookstore stickers that promote reading">
+                    <h3>A set of four Book Haven Bookstore stickers that promote reading</h3>
+                    <p>$17.50</p>
+                    <button class="add-to-cart-btn" data-name="A set of four Book Haven Bookstore stickers that promote reading" data-price="17.50">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Book Haven. All rights reserved.</p>
+        <p>123 Bookworm Lane, Readington, RT 54321</p>
+    </footer>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

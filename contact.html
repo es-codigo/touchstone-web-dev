@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Custom Orders - Book Haven</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="https://cdn2.sophia.org/markup_pictures/38797/file/c08fd4e43a71064a2c5800add4307345.png" alt="Book Haven Logo" class="logo-img">
+                Book Haven
+            </a>
+            <button class="hamburger" id="hamburger-menu" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="cart-icon">
+                <a href="#" id="view-cart-link">🛒 <span id="cart-count">0</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-form-section">
+            <h1>Contact Us & Custom Orders</h1>
+            <p>Have a question or looking for a specific book? Fill out the form below to place a custom order or get in touch with us.</p>
+
+            <form id="custom-order-form">
+                <label for="order-name">Your Name:</label>
+                <input type="text" id="order-name" name="name" required>
+
+                <label for="order-email">Your Email:</label>
+                <input type="email" id="order-email" name="email" required>
+
+                <label for="order-details">Order Details / Inquiry:</label>
+                <textarea id="order-details" name="details" rows="5" required placeholder="Please provide the book title, author, and any other relevant details."></textarea>
+
+                <button type="submit">Submit Request</button>
+            </form>
+            <p id="order-response" role="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Book Haven. All rights reserved.</p>
+        <p>123 Bookworm Lane, Readington, RT 54321</p>
+    </footer>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

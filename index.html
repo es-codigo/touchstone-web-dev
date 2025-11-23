@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Haven - Your Cozy Corner for Books</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="https://cdn2.sophia.org/markup_pictures/38797/file/c08fd4e43a71064a2c5800add4307345.png" alt="Book Haven Logo" class="logo-img">
+                Book Haven
+            </a>
+            <button class="hamburger" id="hamburger-menu" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="cart-icon">
+                <a href="#" id="view-cart-link">🛒 <span id="cart-count">0</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Welcome to Book Haven</h1>
+            <p>Where Readers Find Their World.</p>
+        </section>
+
+        <section class="featured-products">
+            <h2>Featured Books</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://cdn2.sophia.org/markup_pictures/42784/file/cbbabbf6c98fb9ac8d5d0e00e904b023.png" alt="Brie Mine 4Ever, a book for cheese lovers">
+                    <h3>Brie Mine 4Ever, a book for cheese lovers</h3>
+                    <p>$15.99</p>
+                    <button class="add-to-cart-btn" data-name="Brie Mine 4Ever, a book for cheese lovers" data-price="15.99">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://cdn2.sophia.org/markup_pictures/42785/file/09d7c4abfd897fef28d79af05ca02e2e.png" alt="Glory Riders, a book about bikers">
+                    <h3>Glory Riders, a book about bikers</h3>
+                    <p>$18.99</p>
+                    <button class="add-to-cart-btn" data-name="Glory Riders, a book about bikers" data-price="18.99">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://cdn2.sophia.org/markup_pictures/42786/file/ba3a50be61dab549f87ba951a49ed110.png" alt="Sorcerer’s Shadowed Chronicles, a fantasy book">
+                    <h3>Sorcerer’s Shadowed Chronicles, a fantasy book</h3>
+                    <p>$14.50</p>
+                    <button class="add-to-cart-btn" data-name="Sorcerer’s Shadowed Chronicles, a fantasy book" data-price="14.50">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="subscription">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get the latest updates on new arrivals and special offers.</p>
+            <form id="subscribe-form">
+                <input type="email" id="email-input" placeholder="Enter your email" required aria-label="Email for newsletter subscription">
+                <button type="submit">Subscribe</button>
+            </form>
+            <p id="subscribe-message" role="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Book Haven. All rights reserved.</p>
+        <p>123 Bookworm Lane, Readington, RT 54321</p>
+    </footer>
+
+    <!-- Modal for Shopping Cart -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
